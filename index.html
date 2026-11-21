@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Privacy | PhotoFulfil</title>
+<meta name="description" content="PhotoFulfil is in testing with eBay's Sandbox and doesn't hold information about real eBay sellers or buyers.">
+<!--
+  Short holding page for the eBay Sandbox only (CLAUDE.md §20 #34 a).
+  Replace it with the full privacy policy (docs/legal/privacy-policy.html)
+  before eBay production keys are used. Keep it honest: if PhotoFulfil starts
+  holding anything about real people, this page is no longer true.
+  No scripts, fonts, images or cookies, so the page itself collects nothing.
+-->
+<style>
+  :root {
+    --bg: #f5f7f6;
+    --text: #1c2733;
+    --muted: #55606b;
+    --border: #d5dcd8;
+    --surface: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #11181d;
+      --text: #e6ecef;
+      --muted: #9aa6ad;
+      --border: #2c373e;
+      --surface: #182127;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  .name { margin: 0; color: var(--muted); font-weight: 600; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0.25rem 0 0.4rem; }
+  h2 { font-size: 1.25rem; line-height: 1.3; margin: 2.25rem 0 0.6rem; }
+  p, ul { margin: 0 0 1rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: 0.4rem; }
+  .meta { margin: 0 0 1.75rem; color: var(--muted); }
+  .status { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.1rem 1.25rem 0.2rem; }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    h1 { font-size: 1.7rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <p class="name">PhotoFulfil</p>
+  <h1>Privacy</h1>
+  <p class="meta">Last updated: 21 November 2026</p>
+</header>
+
+<p>PhotoFulfil is an app being built for eBay sellers. It will help a seller photograph each order before posting it, and send those photos to the buyer through eBay.</p>
+
+<section class="status" aria-labelledby="testing">
+  <h2 id="testing" style="margin-top:0">PhotoFulfil is still being tested</h2>
+  <ul>
+    <li>It isn't available to the public yet.</li>
+    <li>It works only with eBay's Sandbox: eBay's separate test site, which uses made-up accounts. It isn't connected to the real eBay site.</li>
+    <li>It doesn't collect or hold any information about real eBay sellers or buyers.</li>
+  </ul>
+</section>
+
+<h2 id="tests">What the tests use</h2>
+<p>Only made-up eBay Sandbox accounts and their test orders. When one of these test accounts signs in to eBay and agrees, eBay lets PhotoFulfil:</p>
+<ul>
+  <li>see which test account signed in;</li>
+  <li>read its test orders;</li>
+  <li>send test messages to its test buyers;</li>
+  <li>upload test photos for those messages.</li>
+</ul>
+<p>eBay describes the photo permission as viewing and managing inventory and offers. PhotoFulfil uses it only to upload photos, and never changes listings.</p>
+<p>This test information is kept only on the computers PhotoFulfil is built and tested on. It isn't sold, shared with anyone else, or used for advertising.</p>
+
+<h2 id="later">Before PhotoFulfil works with real eBay accounts</h2>
+<p>This page will be replaced by PhotoFulfil's full privacy policy. That policy will explain what information PhotoFulfil uses about sellers, their teams and their buyers, why it uses it, how long it keeps it, and the rights people have over it.</p>
+
+</main>
+</body>
+</html>
