@@ -5,12 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Privacy | PhotoFulfil</title>
-<meta name="description" content="PhotoFulfil is in testing with eBay's Sandbox and doesn't hold information about real eBay sellers or buyers.">
+<meta name="description" content="PhotoFulfil is in testing. It isn't open to the public, and the only real eBay account it uses is its builder's own.">
 <!--
-  Short holding page for the eBay Sandbox only (CLAUDE.md §20 #34 a).
+  Holding page (CLAUDE.md §20 #34 a and c). It is the privacy page for the
+  eBay Sandbox and, for the live eBay proof of concept, for production too.
+  Copy it to the public site just before production keys are switched on,
+  and set "Last updated" to that day.
   Replace it with the full privacy policy (docs/legal/privacy-policy.html)
-  before eBay production keys are used. Keep it honest: if PhotoFulfil starts
-  holding anything about real people, this page is no longer true.
+  before any seller other than the product owner connects a real eBay account.
+  Keep it honest: if what PhotoFulfil holds changes, change this page first.
+  The "closes their eBay account" section describes the AWS Lambda stand-in
+  (CLAUDE.md §20 #34 d); if the backend's own address replaces it before the
+  full policy is published, describe the backend's deletion instead.
   No scripts, fonts, images or cookies, so the page itself collects nothing.
 -->
 <style>
@@ -47,6 +53,8 @@
   li { margin-bottom: 0.4rem; }
   .meta { margin: 0 0 1.75rem; color: var(--muted); }
   .status { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1.1rem 1.25rem 0.2rem; }
+  .status h2 { margin-top: 0; }
+  .small { color: var(--muted); font-size: 0.95em; }
   @media (max-width: 560px) {
     body { font-size: 16px; }
     h1 { font-size: 1.7rem; }
@@ -59,33 +67,46 @@
 <header>
   <p class="name">PhotoFulfil</p>
   <h1>Privacy</h1>
-  <p class="meta">Last updated: 21 November 2026</p>
+  <p class="meta">Last updated: 5 December 2026</p>
 </header>
 
 <p>PhotoFulfil is an app being built for eBay sellers. It will help a seller photograph each order before posting it, and send those photos to the buyer through eBay.</p>
 
 <section class="status" aria-labelledby="testing">
-  <h2 id="testing" style="margin-top:0">PhotoFulfil is still being tested</h2>
+  <h2 id="testing">PhotoFulfil is still being tested</h2>
   <ul>
-    <li>It isn't available to the public yet.</li>
-    <li>It works only with eBay's Sandbox: eBay's separate test site, which uses made-up accounts. It isn't connected to the real eBay site.</li>
-    <li>It doesn't collect or hold any information about real eBay sellers or buyers.</li>
+    <li>It isn't available to the public yet, and nobody else can sign up.</li>
+    <li>Most testing uses eBay's Sandbox: eBay's separate test site, which uses made-up accounts.</li>
+    <li>A small test also runs on the real eBay site. It uses only the eBay seller account of the person building PhotoFulfil, and orders from buyers who were told about the test and agreed to take part.</li>
   </ul>
 </section>
 
-<h2 id="tests">What the tests use</h2>
-<p>Only made-up eBay Sandbox accounts and their test orders. When one of these test accounts signs in to eBay and agrees, eBay lets PhotoFulfil:</p>
+<h2 id="permissions">What eBay lets PhotoFulfil do</h2>
+<p>When a seller account signs in to eBay through PhotoFulfil and agrees, eBay lets PhotoFulfil:</p>
 <ul>
-  <li>see which test account signed in;</li>
-  <li>read its test orders;</li>
-  <li>send test messages to its test buyers;</li>
-  <li>upload test photos for those messages.</li>
+  <li>see which account signed in;</li>
+  <li>read its orders;</li>
+  <li>send messages to its buyers;</li>
+  <li>upload photos for those messages.</li>
 </ul>
 <p>eBay describes the photo permission as viewing and managing inventory and offers. PhotoFulfil uses it only to upload photos, and never changes listings.</p>
-<p>This test information is kept only on the computers PhotoFulfil is built and tested on. It isn't sold, shared with anyone else, or used for advertising.</p>
 
-<h2 id="later">Before PhotoFulfil works with real eBay accounts</h2>
-<p>This page will be replaced by PhotoFulfil's full privacy policy. That policy will explain what information PhotoFulfil uses about sellers, their teams and their buyers, why it uses it, how long it keeps it, and the rights people have over it.</p>
+<h2 id="live-test">The test on the real eBay site</h2>
+<ul>
+  <li>eBay's order details include the buyer's name and postal address. PhotoFulfil reads them only to run the test, and doesn't keep them.</li>
+  <li>The photos show the item being sent. They're uploaded to eBay so they can go in the message, and eBay holds those copies under its own terms.</li>
+</ul>
+
+<h2 id="closed-accounts">When someone closes their eBay account</h2>
+<p>eBay tells every app that uses it when any eBay member closes their account, so the app can delete what it holds about them. PhotoFulfil receives these notices at a small program on Amazon Web Services' servers in Stockholm, Sweden. While PhotoFulfil is being tested, it holds nothing about any eBay member except its builder's own test account, so the program confirms each notice has arrived and keeps nothing from it.</p>
+
+<h2 id="where">Where information is kept</h2>
+<p>Only on the computers PhotoFulfil is built on. Nothing is sold, used for advertising, or shared with anyone other than eBay and Amazon Web Services as described here.</p>
+
+<h2 id="later">Before PhotoFulfil opens to other sellers</h2>
+<p>This page will be replaced by PhotoFulfil's full privacy policy before any other seller can connect an eBay account. That policy will explain what information PhotoFulfil uses about sellers, their teams and their buyers, why it uses it, how long it keeps it, and the rights people have over it.</p>
+
+<p class="small">This page is hosted on GitHub Pages and uses no cookies. GitHub may record visitors' IP addresses for security, under GitHub's own privacy statement.</p>
 
 </main>
 </body>
